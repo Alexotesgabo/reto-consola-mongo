@@ -1,0 +1,31 @@
+# --- .NET / Visual Studio ---
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# --- VS Code / JetBrains (opcionales) ---
+.vscode/
+.idea/
+
+# --- Test & Coverage ---
+TestResults/
+*.trx
+coverage/
+*.coverage
+*.coveragexml
+
+# --- Logs y temporales ---
+logs/
+*.log
+
+# --- Archivos del SO ---
+.DS_Store
+Thumbs.db
+
+# --- Secretos/local ---
+.env
+
+# --- Docker (opcional) ---
+docker-compose.override.yml
